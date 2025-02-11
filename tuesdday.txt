@@ -1,0 +1,9 @@
+git add
+git file name
+git commit -m'message'
+git origin master
+git pull
+git fetch
+git merge
+git rebase
+git  restart
